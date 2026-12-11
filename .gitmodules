@@ -9,4 +9,4 @@
 	url = https://github.com/zyronon/V2Next-app
 [submodule "V2Next-script"]
 	path = V2Next-script
-	url = https://github.com/zyronon/V2Next-script
+	url = https://github.com/Ansen/V2Next-script.git
